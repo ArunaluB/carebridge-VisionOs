@@ -3,6 +3,9 @@
 
 > Submission Instructions: This README is completed as the full assignment report document, as required.
 
+### Demo Video
+[Watch the Application Demo Video](https://drive.google.com/file/d/1Ycv39zQfRbaib58l7x9X3M-0bfEGQWdF/view?usp=sharing)
+
 ---
 
 ## Student Details
