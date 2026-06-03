@@ -1,24 +1,36 @@
 # Xcode
-*.xcuserstate
-*.xcuserdatad/
+#
+# gitignore contributors: remember to update Global/Xcode.gitignore, Objective-C.gitignore & Swift.gitignore
+
+## User settings
 xcuserdata/
-*.xcworkspace/xcuserdata/
-DerivedData/
-build/
+
+## compatibility with Xcode 8 and earlier (faulty Xcode crash log, see http://stackoverflow.com/a/20458186/372069)
+*.xcscmblueprint
+
+## compatibility with Xcode 3 and earlier (requires Mac OS X 10.4 or earlier)
+*.pbuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcuserstate
+
+## Obj-C/Swift specific
 *.hmap
+
+## App packaging
 *.ipa
 *.dSYM.zip
 *.dSYM
 
+## Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
 # Swift Package Manager
+.swiftpm/xcode
 .build/
 Packages/Build/
-
-# macOS
-.DS_Store
-.AppleDouble
-.LSOverride
-._*
 
 # CocoaPods
 Pods/
@@ -31,3 +43,14 @@ fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
+
+# Code Injection
+iOSInjectionProject/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+DerivedData/
+build/
